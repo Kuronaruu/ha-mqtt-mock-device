@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+
+# Home Assistant runtime data
+ha-config/
+
+# Mosquitto runtime data
+mosquitto/data/
+mosquitto/log/
+
+# OS files
+.DS_Store
